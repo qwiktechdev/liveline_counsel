@@ -1,0 +1,20 @@
+{
+  "short_name": "Lifeline Counsel",
+  "name": "Lifeline Counsel — Law Firm",
+  "icons": [
+    {
+      "src": "image/logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "image/logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#050505",
+  "background_color": "#ffffff"
+}
