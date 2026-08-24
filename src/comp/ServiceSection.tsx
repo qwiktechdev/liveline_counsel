@@ -16,7 +16,7 @@ const features = [
   {
     icon: FaShieldAlt,
     title: 'Client Protection',
-    description: 'Your interests come first — we shield you from risk and guide you through complex legal terrain.',
+    description: 'Your interests come first. We shield you from risk and guide you through complex legal terrain.',
   },
   {
     icon: FaUsers,
@@ -27,17 +27,17 @@ const features = [
 
 const ServiceSection: React.FC = () => {
   return (
-    <section className="bg-white py-20 md:py-28">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-16 px-4 md:px-8 lg:grid-cols-2">
+    <section className="bg-white py-16 sm:py-20 md:py-28">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:gap-16 sm:px-6 md:px-8 lg:grid-cols-2">
         <div>
           <span className="section-label">Why Lifeline Counsel</span>
           <h2 className="section-title mt-3">A firm built on trust, results, and relentless advocacy</h2>
-          <p className="mt-6 text-lg leading-relaxed text-slate-600">
+          <p className="mt-4 text-base leading-relaxed text-slate-600 sm:mt-6 sm:text-lg">
             For over two decades, Lifeline Counsel has stood beside individuals, families, and businesses
             facing their most critical legal challenges. We combine deep legal expertise with a human
-            approach — because every case carries real stakes.
+            approach, because every case carries real stakes.
           </p>
-          <Link to="/Contact-us" className="btn-primary mt-8">
+          <Link to="/Contact-us" className="btn-primary mt-6 w-full sm:mt-8 sm:w-auto">
             Schedule a Consultation
             <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <line x1="5" y1="12" x2="19" y2="12" />
@@ -46,15 +46,15 @@ const ServiceSection: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6">
           {features.map((feature) => {
             const Icon = feature.icon;
             return (
               <div
                 key={feature.title}
-                className="group border border-slate-200 bg-slate-50/50 p-6 transition hover:border-accent-400/40 hover:bg-white hover:shadow-soft"
+                className="group rounded-2xl border border-slate-200 bg-slate-50/50 p-5 transition hover:border-brand-300 hover:bg-white hover:shadow-soft sm:p-6"
               >
-                <div className="mb-4 inline-flex border border-brand-900/10 bg-brand-900 p-3 text-accent-400 transition group-hover:bg-accent-400 group-hover:text-brand-950">
+                <div className="mb-4 inline-flex rounded-xl bg-brand-900 p-3 text-white transition group-hover:bg-brand-800">
                   <Icon className="text-xl" />
                 </div>
                 <h3 className="font-semibold text-brand-900">{feature.title}</h3>

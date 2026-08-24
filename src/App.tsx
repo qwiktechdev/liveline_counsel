@@ -20,6 +20,7 @@ import LoanPage from "./pages/LoanPage";
 import LoanLog from "./pages/LoanLog";
 import FundAccount from "./pages/FundAccount";
 import Support from "./pages/Support";
+import ContactMessages from "./pages/ContactMessages";
 import AccountSettingsPage from "./pages/AccountSeetingPage";
 
 function App() {
@@ -33,6 +34,7 @@ function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/insights" element={<Insights />} />
           <Route path="/Contact-us" element={<ContactUS />} />
+          <Route path="/admin/contact-messages" element={<ContactMessages />} />
           <Route path="/book-consultation" element={<Navigate to="/Contact-us" replace />} />
           <Route path="/login" element={<Login />} />
           <Route path="/auth/register" element={<Register />} />

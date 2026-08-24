@@ -63,8 +63,8 @@ const Dashboard: React.FC = () => {
     if (key === 'wallet') return shell.user?.wallet ? '$' + formatNumber(shell.user.wallet) : '$0';
     if (key === 'transfer') return totalAmount ? '$' + formatNumber(totalAmount) : '$0';
     if (key === 'loan') return totalLoad ? '$' + formatNumber(totalLoad) : '$0';
-    if (key === 'account') return shell.user?.accountNumber ?? '—';
-    return '—';
+    if (key === 'account') return shell.user?.accountNumber ?? 'N/A';
+    return 'N/A';
   };
 
   const getStatCta = (key: string) => {

@@ -3,7 +3,7 @@ export const SITE = {
   tagline: 'Advocates for Justice. Counsel You Can Trust.',
   description:
     'Lifeline Counsel is a full-service law firm delivering strategic legal counsel across corporate, family, criminal, and civil matters.',
-  email: 'contact@lifelinecounsel.com',
+  email: 'contact@lifelinecounsel.online',
   phone: '+1 (205) 549-2340',
   address: '1408 Mollys Pl, Alabaster, AL 35007',
   logo: '/image/logo.png',
@@ -64,7 +64,7 @@ export const INSIGHTS = [
     slug: 'estate-planning-essentials-for-families',
     category: 'Estate Law',
     title: 'Estate Planning Essentials for Modern Families',
-    excerpt: 'Wills, trusts, and powers of attorney — the documents every family should have in place.',
+    excerpt: 'Wills, trusts, and powers of attorney. The documents every family should have in place.',
     date: 'Jul 28, 2026',
     readTime: '8 min read',
     image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=900&q=80',
@@ -97,7 +97,7 @@ export const TESTIMONIALS = [
     name: 'David Chen',
     title: 'Personal Injury Client',
     review:
-      'They fought for fair compensation when I needed it most. I felt genuinely supported — not like just another case file.',
+      'They fought for fair compensation when I needed it most. I felt genuinely supported, not like just another case file.',
   },
 ];
 

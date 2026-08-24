@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 
 function Insights() {
   return (
-    <div>
+    <div className="overflow-x-hidden">
       <Navbar />
       <PageHero
         title="Legal Insights"
@@ -16,34 +16,34 @@ function Insights() {
         image="https://images.unsplash.com/photo-1505664194772-6be7ac7a2c77?w=1600&q=80"
       />
 
-      <section className="bg-white py-20 md:py-28">
-        <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
+      <section className="bg-white py-16 sm:py-20 md:py-28">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-8">
+          <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
             {INSIGHTS.map((article) => (
               <article
                 key={article.slug}
-                className="group border border-slate-200 bg-white transition hover:border-accent-400/30 hover:shadow-soft"
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:border-brand-300 hover:shadow-soft"
               >
-                <div className="h-52 overflow-hidden">
+                <div className="h-44 overflow-hidden sm:h-52">
                   <img
                     src={article.image}
                     alt={article.title}
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-6">
+                <div className="p-5 sm:p-6">
                   <div className="mb-3 flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider text-slate-500">
-                    <span className="text-accent-500">{article.category}</span>
+                    <span className="text-brand-600">{article.category}</span>
                     <span>·</span>
                     <span>{article.date}</span>
                     <span>·</span>
                     <span>{article.readTime}</span>
                   </div>
-                  <h2 className="font-display text-2xl font-semibold text-brand-900">{article.title}</h2>
+                  <h2 className="font-display text-xl font-semibold text-brand-900 sm:text-2xl">{article.title}</h2>
                   <p className="mt-3 leading-relaxed text-slate-600">{article.excerpt}</p>
                   <button
                     type="button"
-                    className="mt-5 text-sm font-semibold uppercase tracking-wider text-brand-900 transition hover:text-accent-500"
+                    className="mt-5 text-sm font-semibold text-brand-700 transition hover:text-brand-900"
                   >
                     Read Article →
                   </button>
@@ -54,14 +54,14 @@ function Insights() {
         </div>
       </section>
 
-      <section className="border-t border-slate-200 bg-slate-50 py-20 md:py-24">
-        <div className="mx-auto max-w-3xl px-4 text-center md:px-8">
+      <section className="border-t border-slate-200 bg-slate-50 py-16 sm:py-20 md:py-24">
+        <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 md:px-8">
           <span className="section-label">Have a legal question?</span>
           <h2 className="section-title mt-3">Speak with an attorney today</h2>
-          <p className="mt-4 text-slate-600">
+          <p className="mt-4 text-sm text-slate-600 sm:text-base">
             Articles are for general information only. For advice about your specific situation, book a consultation.
           </p>
-          <Link to="/Contact-us" className="btn-primary mt-8">
+          <Link to="/Contact-us" className="btn-primary mt-8 inline-flex w-full sm:w-auto">
             Book Consultation
           </Link>
         </div>

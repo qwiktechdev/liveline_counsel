@@ -6,7 +6,7 @@ import ContactUs from '../comp/ContactUsMain'
 
 function ContactUS() {
   return (
-    <div>
+    <div className="overflow-x-hidden">
         <Navbar/>
         <ContactUsBanner/>
         <ContactUs/>

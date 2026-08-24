@@ -127,7 +127,7 @@ const LoanRequestLog: React.FC<UserProps> = ({ log = [], getUsers, isAdmin }) =>
           <div className="modal-panel">
             <h3 className="text-lg font-bold text-slate-900">Confirm or Reject Loan</h3>
             <p className="mt-2 text-sm text-slate-600">
-              Amount: <strong>${selectedTransaction.loanAmount}</strong> — Applicant: <strong>{selectedTransaction.fullName}</strong>
+              Amount: <strong>${selectedTransaction.loanAmount}</strong> | Applicant: <strong>{selectedTransaction.fullName}</strong>
             </p>
             <div className="mt-6 flex justify-end gap-3">
               <button type="button" className="btn-success" disabled={loading} onClick={() => handleConfirm(selectedTransaction)}>

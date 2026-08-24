@@ -7,7 +7,7 @@ import HowWeWork from '../comp/HowWeWork'
 
 function WhoWeAre() {
   return (
-    <div>
+    <div className="overflow-x-hidden">
         <Navbar/>
         <WhoWeAreBanner/>
         <Integrety/>

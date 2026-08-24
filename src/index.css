@@ -5,10 +5,15 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
-    @apply bg-slate-50 text-slate-800 antialiased font-sans;
+    @apply overflow-x-hidden bg-slate-50 text-slate-800 antialiased font-sans;
+  }
+
+  img {
+    @apply max-w-full h-auto;
   }
 
   ::selection {
