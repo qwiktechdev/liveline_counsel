@@ -4,7 +4,6 @@ export const SITE = {
   description:
     'Lifeline Counsel is a full-service law firm delivering strategic legal counsel across corporate, family, criminal, and civil matters.',
   email: 'contact@lifelinecounsel.online',
-  phone: '+1 254 467 6546',
   whatsapp: '+1 254 467 6546',
   address: '310 W Central Texas, Killeen, TX 76541',
   logo: '/image/logo.png',
@@ -14,7 +13,6 @@ export const NAV_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/services', label: 'Services' },
-  { to: '/insights', label: 'Insights' },
   { to: '/Contact-us', label: 'Contact' },
 ];
 
@@ -48,36 +46,6 @@ export const PRACTICE_AREAS = [
     title: 'Immigration Law',
     description: 'Visas, green cards, citizenship, asylum, and deportation defense for individuals and families.',
     image: 'https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80',
-  },
-];
-
-export const INSIGHTS = [
-  {
-    slug: 'understanding-your-rights-after-an-arrest',
-    category: 'Criminal Defense',
-    title: 'Understanding Your Rights After an Arrest',
-    excerpt: 'What to say, what not to say, and why calling counsel immediately protects your case.',
-    date: 'Aug 12, 2026',
-    readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1589391886646-a639a3910d61?w=900&q=80',
-  },
-  {
-    slug: 'estate-planning-essentials-for-families',
-    category: 'Estate Law',
-    title: 'Estate Planning Essentials for Modern Families',
-    excerpt: 'Wills, trusts, and powers of attorney. The documents every family should have in place.',
-    date: 'Jul 28, 2026',
-    readTime: '8 min read',
-    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=900&q=80',
-  },
-  {
-    slug: 'corporate-compliance-checklist-2026',
-    category: 'Corporate Law',
-    title: 'Corporate Compliance Checklist for 2026',
-    excerpt: 'Key regulatory updates and internal policies every business owner should review this year.',
-    date: 'Jul 15, 2026',
-    readTime: '5 min read',
-    image: 'https://images.unsplash.com/photo-1505664194772-6be7ac7a2c77?w=900&q=80',
   },
 ];
 

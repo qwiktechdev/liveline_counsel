@@ -3,7 +3,7 @@ import { collection, doc, serverTimestamp, setDoc } from 'firebase/firestore';
 import { database } from '../firebase';
 import { getRandomString } from '../Services/GetRandomNumber';
 import { SITE } from '../config/site';
-import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaWhatsapp } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaEnvelope, FaClock, FaWhatsapp } from 'react-icons/fa';
 
 interface ContactUsProps {
   hidImage4?: boolean;
@@ -51,7 +51,6 @@ const ContactUs: React.FC<ContactUsProps> = ({ hidImage4 = false }) => {
 
   const contactDetails = [
     { icon: FaMapMarkerAlt, label: 'Office', value: SITE.address },
-    { icon: FaPhone, label: 'Phone', value: SITE.phone, href: `tel:${SITE.phone.replace(/\D/g, '')}` },
     { icon: FaWhatsapp, label: 'WhatsApp', value: SITE.whatsapp, href: `https://wa.me/${SITE.whatsapp.replace(/\D/g, '')}` },
     { icon: FaEnvelope, label: 'Email', value: SITE.email, href: `mailto:${SITE.email}` },
     { icon: FaClock, label: 'Hours', value: 'Mon – Fri: 8:00 AM – 6:00 PM' },

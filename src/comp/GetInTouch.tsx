@@ -33,12 +33,12 @@ const GetInTouch = () => {
             <p className="text-gray-600">310 W Central Texas</p>
             <p className="text-gray-600">Killeen, TX 76541</p>
           </div>
-          {/* Phone Section */}
+          {/* WhatsApp Section */}
           <div className="md:w-1/3">
-            <h3 className="text-xl font-semibold">Phone</h3>
+            <h3 className="text-xl font-semibold">WhatsApp</h3>
             <p className="text-gray-600 mt-2 flex items-center">
               <span className="ml-2">
-                <a href="tel:+12544676546" className="hover:text-brand-600">
+                <a href="https://wa.me/12544676546" className="hover:text-brand-600">
                   +1 254 467 6546
                 </a>
               </span>

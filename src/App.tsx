@@ -10,7 +10,6 @@ import ProductDetail from "./pages/ProductDetails";
 import WhoWeAre from "./pages/WhoWeAre";
 import ContactUS from "./pages/ContactUS";
 import Services from "./pages/Services";
-import Insights from "./pages/Insights";
 import UserRegistration from "./pages/UserRegistration";
 import UserLogPage from "./pages/UserLogPage";
 import TransactionPage from "./pages/Transaction";
@@ -32,7 +31,6 @@ function App() {
           <Route path="/about" element={<WhoWeAre />} />
           <Route path="/who-we-are" element={<Navigate to="/about" replace />} />
           <Route path="/services" element={<Services />} />
-          <Route path="/insights" element={<Insights />} />
           <Route path="/Contact-us" element={<ContactUS />} />
           <Route path="/admin/contact-messages" element={<ContactMessages />} />
           <Route path="/book-consultation" element={<Navigate to="/Contact-us" replace />} />

@@ -36,12 +36,7 @@ const Footer: React.FC = () => {
             <div className="space-y-2 text-sm">
               <p className="font-semibold uppercase tracking-wider text-white">Contact</p>
               <p>{SITE.address}</p>
-              <p className="pt-2">
-                <a href={`tel:${SITE.phone.replace(/\D/g, '')}`} className="transition hover:text-white">
-                  {SITE.phone}
-                </a>
-              </p>
-              <p className="flex items-center gap-2">
+              <p className="flex items-center gap-2 pt-2">
                 <FaWhatsapp className="flex-shrink-0" />
                 <a
                   href={`https://wa.me/${SITE.whatsapp.replace(/\D/g, '')}`}
