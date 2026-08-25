@@ -4,8 +4,9 @@ export const SITE = {
   description:
     'Lifeline Counsel is a full-service law firm delivering strategic legal counsel across corporate, family, criminal, and civil matters.',
   email: 'contact@lifelinecounsel.online',
-  phone: '+1 (205) 549-2340',
-  address: '1408 Mollys Pl, Alabaster, AL 35007',
+  phone: '+1 254 467 6546',
+  whatsapp: '+1 254 467 6546',
+  address: '310 W Central Texas, Killeen, TX 76541',
   logo: '/image/logo.png',
 };
 
