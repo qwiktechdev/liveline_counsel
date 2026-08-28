@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from 'react-icons/fa';
 import { NAV_LINKS, SITE } from '../config/site';
 import Logo from './Logo';
 
@@ -36,15 +36,9 @@ const Footer: React.FC = () => {
             <div className="space-y-2 text-sm">
               <p className="font-semibold uppercase tracking-wider text-white">Contact</p>
               <p>{SITE.address}</p>
-              <p className="flex items-center gap-2 pt-2">
-                <FaWhatsapp className="flex-shrink-0" />
-                <a
-                  href={`https://wa.me/${SITE.whatsapp.replace(/\D/g, '')}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition hover:text-white"
-                >
-                  {SITE.whatsapp}
+              <p className="pt-2">
+                <a href={`tel:${SITE.phone.replace(/\D/g, '')}`} className="transition hover:text-white">
+                  {SITE.phone}
                 </a>
               </p>
               <p>

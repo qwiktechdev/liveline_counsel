@@ -48,7 +48,7 @@ const HowWeWork: React.FC = () => {
             </div>
             <div className="rounded-2xl border border-brand-900 bg-brand-900 p-6 text-slate-200 sm:p-8">
               <p className="text-sm leading-relaxed sm:text-base">
-                At Lifeline Counsel, we are more than attorneys. We are advocates, advisors, and allies.
+                At Lifeline Consult, we are more than attorneys. We are advocates, advisors, and allies.
                 Your success is our mission, and we measure our work by the outcomes we deliver for you.
               </p>
               <Link to="/Contact-us" className="btn-accent mt-6 inline-flex w-full sm:w-auto">

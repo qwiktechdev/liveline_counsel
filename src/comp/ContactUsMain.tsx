@@ -3,7 +3,7 @@ import { collection, doc, serverTimestamp, setDoc } from 'firebase/firestore';
 import { database } from '../firebase';
 import { getRandomString } from '../Services/GetRandomNumber';
 import { SITE } from '../config/site';
-import { FaMapMarkerAlt, FaEnvelope, FaClock, FaWhatsapp } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock } from 'react-icons/fa';
 
 interface ContactUsProps {
   hidImage4?: boolean;
@@ -51,7 +51,7 @@ const ContactUs: React.FC<ContactUsProps> = ({ hidImage4 = false }) => {
 
   const contactDetails = [
     { icon: FaMapMarkerAlt, label: 'Office', value: SITE.address },
-    { icon: FaWhatsapp, label: 'WhatsApp', value: SITE.whatsapp, href: `https://wa.me/${SITE.whatsapp.replace(/\D/g, '')}` },
+    { icon: FaPhone, label: 'Phone', value: SITE.phone, href: `tel:${SITE.phone.replace(/\D/g, '')}` },
     { icon: FaEnvelope, label: 'Email', value: SITE.email, href: `mailto:${SITE.email}` },
     { icon: FaClock, label: 'Hours', value: 'Mon – Fri: 8:00 AM – 6:00 PM' },
   ];
@@ -94,7 +94,7 @@ const ContactUs: React.FC<ContactUsProps> = ({ hidImage4 = false }) => {
             <div className="overflow-hidden rounded-2xl border border-slate-200">
               <img
                 src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
-                alt="Lifeline Counsel office"
+                alt="Lifeline Consult office"
                 className="h-44 w-full object-cover sm:h-48"
               />
             </div>

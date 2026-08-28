@@ -30,10 +30,10 @@ const ServiceSection: React.FC = () => {
     <section className="bg-white py-16 sm:py-20 md:py-28">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:gap-16 sm:px-6 md:px-8 lg:grid-cols-2">
         <div>
-          <span className="section-label">Why Lifeline Counsel</span>
+          <span className="section-label">Why Lifeline Consult</span>
           <h2 className="section-title mt-3">A firm built on trust, results, and relentless advocacy</h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:mt-6 sm:text-lg">
-            For over two decades, Lifeline Counsel has stood beside individuals, families, and businesses
+            For over two decades, Lifeline Consult has stood beside individuals, families, and businesses
             facing their most critical legal challenges. We combine deep legal expertise with a human
             approach, because every case carries real stakes.
           </p>

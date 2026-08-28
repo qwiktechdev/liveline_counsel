@@ -44,7 +44,7 @@ const TestimonialsSection: React.FC = () => {
           <div className="overflow-hidden rounded-2xl border border-slate-200 shadow-card">
             <img
               src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=900&q=80"
-              alt="Lifeline Counsel attorneys"
+              alt="Lifeline Consult attorneys"
               className="h-56 w-full object-cover sm:h-72 lg:h-full"
             />
           </div>
@@ -52,7 +52,7 @@ const TestimonialsSection: React.FC = () => {
             <span className="section-label">Our Commitment</span>
             <h2 className="section-title mt-3">When you need a lifeline, we answer</h2>
             <p className="mt-4 leading-relaxed text-slate-600 sm:mt-6">
-              Legal challenges can feel overwhelming. At Lifeline Counsel, we make the process clear,
+              Legal challenges can feel overwhelming. At Lifeline Consult, we make the process clear,
               strategic, and human. From your first consultation to final resolution, our attorneys
               provide honest counsel, transparent communication, and tireless representation.
             </p>

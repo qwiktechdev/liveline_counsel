@@ -1,11 +1,11 @@
 export const SITE = {
-  name: 'Lifeline Counsel',
+  name: 'Lifeline Consult',
   tagline: 'Advocates for Justice. Counsel You Can Trust.',
   description:
-    'Lifeline Counsel is a full-service law firm delivering strategic legal counsel across corporate, family, criminal, and civil matters.',
-  email: 'contact@lifelinecounsel.online',
-  whatsapp: '+1 254 467 6546',
-  address: '310 W Central Texas, Killeen, TX 76541',
+    'Lifeline Consult is a full-service law firm delivering strategic legal counsel across corporate, family, criminal, and civil matters.',
+  email: 'contact@lifelineconsult.online',
+  phone: '+1 661 952 7959',
+  address: '314 East Rowland Street, Covina, California 91723, United States',
   logo: '/image/logo.png',
 };
 
@@ -54,13 +54,13 @@ export const TESTIMONIALS = [
     name: 'Michael Reynolds',
     title: 'Business Owner',
     review:
-      'Lifeline Counsel handled our contract dispute with precision and professionalism. They kept us informed at every stage and delivered a result that protected our company.',
+      'Lifeline Consult handled our contract dispute with precision and professionalism. They kept us informed at every stage and delivered a result that protected our company.',
   },
   {
     name: 'Angela Torres',
     title: 'Family Law Client',
     review:
-      'During one of the hardest periods of my life, the team at Lifeline Counsel was compassionate, responsive, and fiercely dedicated to my family\'s best interests.',
+      'During one of the hardest periods of my life, the team at Lifeline Consult was compassionate, responsive, and fiercely dedicated to my family\'s best interests.',
   },
   {
     name: 'David Chen',

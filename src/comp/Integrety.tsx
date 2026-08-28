@@ -17,7 +17,7 @@ function Integrety() {
 
         <div className="mt-8 space-y-5 text-base leading-relaxed text-slate-600 sm:mt-10 sm:space-y-6 sm:text-lg">
           <p>
-            Lifeline Counsel was founded on a simple belief: everyone deserves access to exceptional
+            Lifeline Consult was founded on a simple belief: everyone deserves access to exceptional
             legal representation. What began as a small practice has grown into a respected full-service
             firm serving individuals, families, and businesses across Alabama and beyond.
           </p>
@@ -27,7 +27,7 @@ function Integrety() {
             We build relationships founded on trust, transparency, and results.
           </p>
           <p>
-            When life throws its hardest challenges your way, Lifeline Counsel is the partner you
+            When life throws its hardest challenges your way, Lifeline Consult is the partner you
             can count on. We listen first, strategize carefully, and fight fiercely for the outcomes
             you deserve.
           </p>
