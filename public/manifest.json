@@ -3,13 +3,13 @@
   "name": "Lifeline Consult Law Firm",
   "icons": [
     {
-      "src": "image/logo.png",
-      "type": "image/png",
+      "src": "image/logo1.jpeg",
+      "type": "image/jpeg",
       "sizes": "192x192"
     },
     {
-      "src": "image/logo.png",
-      "type": "image/png",
+      "src": "image/logo1.jpeg",
+      "type": "image/jpeg",
       "sizes": "512x512"
     }
   ],

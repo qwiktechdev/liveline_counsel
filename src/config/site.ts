@@ -6,7 +6,7 @@ export const SITE = {
   email: 'contact@lifelineconsult.online',
   phone: '+1 661 952 7959',
   address: '314 East Rowland Street, Covina, California 91723, United States',
-  logo: '/image/logo.png',
+  logo: '/image/logo.jpeg',
 };
 
 export const NAV_LINKS = [
@@ -20,7 +20,7 @@ export const PRACTICE_AREAS = [
   {
     title: 'Corporate & Business Law',
     description: 'Entity formation, contracts, mergers, compliance, and commercial disputes for growing businesses.',
-    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80',
   },
   {
     title: 'Family & Estate Law',
@@ -30,12 +30,12 @@ export const PRACTICE_AREAS = [
   {
     title: 'Criminal Defense',
     description: 'Aggressive representation for misdemeanors and felonies, from investigation through trial.',
-    image: 'https://images.unsplash.com/photo-1589391886646-a639a3910d61?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1593115057322-e94b77572f20?w=800&q=80',
   },
   {
     title: 'Personal Injury',
     description: 'Recovering compensation for accidents, medical malpractice, and wrongful death claims.',
-    image: 'https://images.unsplash.com/photo-1505664194772-6be7ac7a2c77?w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1554734867-bf3c00a49371?w=800&q=80',
   },
   {
     title: 'Real Estate Law',

@@ -5,7 +5,7 @@ import { SITE, STATS } from '../config/site';
 const heroImages = [
   'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=80',
   'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1600&q=80',
-  'https://images.unsplash.com/photo-1505664194772-6be7ac7a2c77?w=1600&q=80',
+  'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600&q=80',
 ];
 
 const Banner: React.FC = () => {
